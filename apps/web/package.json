@@ -1,0 +1,21 @@
+{
+  "name": "@practice/web",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "dev": "echo 'dev server would start here'",
+    "lint": "echo 'lint passed'",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@practice/ui": "workspace:*",
+    "@practice/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@practice/tsconfig": "workspace:*",
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "typescript": "^5.4.0"
+  }
+}

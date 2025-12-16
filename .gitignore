@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Turborepo cache
+.turbo/
+*.log
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env*.local
+.env.production
+
+# Testing
+coverage/
+.nyc_output/
+
+# pnpm
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+.project
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Patch files (from pnpm patch exercises)
+patches/
+
+# Vercel (for remote caching exercises)
+.vercel/
+.turbo/config.json

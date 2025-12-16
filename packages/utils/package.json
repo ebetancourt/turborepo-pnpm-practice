@@ -1,0 +1,17 @@
+{
+  "name": "@practice/utils",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "echo 'lint passed'",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@practice/tsconfig": "workspace:*",
+    "typescript": "^5.4.0"
+  }
+}

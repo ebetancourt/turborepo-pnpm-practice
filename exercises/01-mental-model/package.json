@@ -1,0 +1,13 @@
+{
+  "name": "@practice/exercise-01",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Session 1: Explore pnpm's content-addressable store",
+  "scripts": {
+    "explore": "echo 'Run: ls -la node_modules && ls -la node_modules/.pnpm'"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "dayjs": "^1.11.10"
+  }
+}
